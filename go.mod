@@ -1,6 +1,6 @@
 module shareplane
 
-go 1.26.1
+go 1.27.4
 
 require (
 	github.com/charmbracelet/bubbletea v0.25.0
